@@ -6,6 +6,8 @@ import RegisterView from './views/RegisterView/RegisterView';
 import UserProfileView from './views/UserProfileView/UserProfileView';
 import MainNav from './components/MainNav/MainNav';
 import ProtectedRoute from './components/ProtectedRoute';
+import JokeView from './views/JokeView/JokeView';
+import SpotifyView from './views/SpotifyView/SpotifyView';
 
 export default function App() {
 
@@ -16,6 +18,8 @@ export default function App() {
           <main id="main-content">
             <Routes>
               <Route path="/" element={<HomeView />} />
+              <Route path="/joke" element={<JokeView/>}/>
+              <Route path="/spotify" element={<SpotifyView/>}/>
               <Route path="/login" element={<LoginView />} />
               <Route path="/logout" element={<LogoutView />} />
               <Route path="/register" element={<RegisterView />} />
